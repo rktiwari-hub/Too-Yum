@@ -1,0 +1,51 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"League Spartan",sans-serif;background:#f7f0ea;color:#1c1c1c}
+.page{max-width:1200px;margin:28px auto;padding:24px 28px;background:#fff7ee;border-radius:28px;box-shadow:0 10px 40px rgba(0,0,0,.08)}
+.topbar{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:8px;font-family:"Pacifico",cursive;font-size:26px}
+.logo img{width:190px;height:190px;object-fit: contain}
+.spark{color:#f7a400}
+.nav a{margin:0 14px;text-decoration:none;color:#1c1c1c;font-weight:600}
+.nav .active{color:#1c6b2f;position:relative}
+.nav .active:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:3px;background:#1c6b2f;border-radius:20px}
+.search{position:relative;display:flex;align-items:center;background:#fff;border:1px solid #d9d2cb;border-radius:999px;padding:8px 12px;min-width:300px;gap:10px}
+.search input{border:none;outline:none;background:transparent;width:180px}
+.cart{background:#000;color:#fff;padding:6px 8px;border-radius:8px}
+.badge{position:absolute;right:8px;top:-8px;background:#e63946;color:#fff;border-radius:50%;font-size:12px;padding:4px 6px}
+
+.hero{display:grid;grid-template-columns:1.1fr 1fr .7fr;gap:24px;margin-top:30px;align-items:center}
+.hero-left h1{font-size:56px;line-height:1}
+.hero-left h1 span{color:#1c6b2f}
+.pill{display:inline-block;border:1px solid #7ab070;color:#1c6b2f;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:16px;background:#e7f3e0}
+.hero-left p{margin:12px 0 24px;color:#555}
+.cta{display:flex;gap:18px;align-items:center;margin-bottom:24px}
+.btn{background:#111;color:#fff;border:none;border-radius:999px;padding:14px 24px;font-weight:700}
+.qty{display:flex;align-items:center;gap:14px;border:1px solid #d9d2cb;border-radius:999px;padding:10px 16px}
+.qty button{border:none;background:none;font-size:18px}
+.features{display:flex;gap:20px}
+.feat{display:flex;flex-direction:column;gap:4px;font-size:13px}
+.feat span{font-size:18px}
+
+.hero-mid{position:relative;text-align:center}
+.pack{width:100%;max-width:420px;transform:rotate(-6deg);filter:drop-shadow(0 20px 30px rgba(0,0,0,.25))}
+.badge-ribbon{position:absolute;left:10%;bottom:20%;background:#f7b500;color:#111;padding:10px 20px;border-radius:8px;font-weight:800;transform:rotate(-8deg);border:3px solid #111}
+
+.hero-right .note{display:flex;gap:12px;align-items:flex-start;margin:16px 0}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:18px}
+.green{background:#1c6b2f}
+.red{background:#d62828}
+.orange{background:#f7a400}
+.hero-right b{display:block;margin-bottom:4px}
+
+.flavours{margin-top:34px;background:linear-gradient(135deg,#195c3a,#1c7a49);border-radius:28px;padding:28px;color:#fff;display:grid;grid-template-columns:220px 1fr;gap:18px}
+.flavour-title h2{font-size:26px}
+.arrows{margin-top:16px;display:flex;gap:10px}
+.arrows button{width:42px;height:42px;border-radius:50%;border:none;background:#e8f0e6}
+.cards{display:flex;gap:18px}
+.card{background:#fff;color:#1c1c1c;border-radius:18px;padding:14px;display:flex;gap:12px;align-items:center;flex:1}
+.card img{width:90px;height:120px;object-fit:cover;border-radius:10px}
+.card h4{font-size:14px}
+.stars{color:#f7a400;font-size:13px}
+.stars span{color:#777}
+.price{font-weight:700;margin:6px 0}
+.card button{border:none;background:#d62828;color:#fff;border-radius:999px;padding:8px 14px;font-size:12px}
